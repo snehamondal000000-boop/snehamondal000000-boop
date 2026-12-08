@@ -1,6 +1,10 @@
-This is Sneha from b.tech,CSE,3rd year at IIE kalyani .
-Interested in Data Analytics and python programming.
+Hi there, I'm Sneha Mondal! 👋
 
+💻 Aspiring Data Analyst | B.Tech CSE Student | Python & AI Enthusiast
+
+Welcome to my GitHub profile! I'm a Computer Science and Engineering student at Ideal Institute of Engineering, affiliated with MAKAUT.
+
+I'm passionate about exploring data, solving problems, and using technology to build meaningful solutions. I enjoy learning new tools and developing my technical skills through hands-on projects.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sneha-mondal-3452b1315) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/5le4NDp0S) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Sneha Mondal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:snehamondal000000@gmail.com) 
